@@ -1,16 +1,5 @@
 [
   {
-    "id": "2107010598838661121-2026-12-07-1930",
-    "title": "【讀劇匯】原創音樂劇《On Air》",
-    "region": "北部",
-    "venue": "PLAY HUB 玩・劇 創意基地",
-    "date": "2026-12-07",
-    "time": "19:30",
-    "price": "800-800",
-    "url": "https://www.opentix.life/event/2107010598838661121",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1791193075766rzIKc7YdHZ.png"
-  },
-  {
     "id": "2102694867868659713-2026-12-10-1930",
     "title": "【讀劇匯】四喜坊劇集 音樂劇《暗戀對象加入了邪教該怎麼辦》",
     "region": "北部",
@@ -363,28 +352,6 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1738919085649iBaG7k21y8.jpeg"
   },
   {
-    "id": "2072965831309205504-2026-12-19-1030",
-    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-    "region": "北部",
-    "venue": "樹林藝文中心演藝廳",
-    "date": "2026-12-19",
-    "time": "10:30",
-    "price": "600-600",
-    "url": "https://www.opentix.life/event/2072965831309205504",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
-  },
-  {
-    "id": "2072965831309205504-2026-12-19-1430",
-    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-    "region": "北部",
-    "venue": "樹林藝文中心演藝廳",
-    "date": "2026-12-19",
-    "time": "14:30",
-    "price": "600-600",
-    "url": "https://www.opentix.life/event/2072965831309205504",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
-  },
-  {
     "id": "2064993947364380673-2026-12-19-1430",
     "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
     "region": "北部",
@@ -427,6 +394,28 @@
     "price": "600-1200",
     "url": "https://www.opentix.life/event/2064993947364380673",
     "image_url": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg"
+  },
+  {
+    "id": "2072965831309205504-2026-12-19-1030",
+    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
+    "region": "北部",
+    "venue": "樹林藝文中心演藝廳",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2072965831309205504",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
+  },
+  {
+    "id": "2072965831309205504-2026-12-19-1430",
+    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
+    "region": "北部",
+    "venue": "樹林藝文中心演藝廳",
+    "date": "2026-12-19",
+    "time": "14:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2072965831309205504",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
   },
   {
     "id": "2078014126655860736-2026-12-19-1430",
