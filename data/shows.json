@@ -1,16 +1,5 @@
 [
   {
-    "id": "2076511977710968833-2026-12-12-1930",
-    "title": "音樂劇《跑跑殭丙仁》",
-    "region": "北部",
-    "venue": "臺北表演藝術中心 球劇場",
-    "date": "2026-12-12",
-    "time": "19:30",
-    "price": "600-2200",
-    "url": "https://www.opentix.life/event/2076511977710968833",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg"
-  },
-  {
     "id": "2076511977710968833-2026-12-13-1430",
     "title": "音樂劇《跑跑殭丙仁》",
     "region": "北部",
@@ -22,15 +11,15 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg"
   },
   {
-    "id": "2067174521020350465-2026-12-12-1930",
-    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
-    "region": "北部",
-    "venue": "桃園展演中心展演廳",
-    "date": "2026-12-12",
-    "time": "19:30",
-    "price": "500-3000",
-    "url": "https://www.opentix.life/event/2067174521020350465",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
+    "id": "2078001512166543361-2026-12-13-1430",
+    "title": "當亞斯遇見人魚",
+    "region": "南部",
+    "venue": "屏東演藝廳實驗劇場",
+    "date": "2026-12-13",
+    "time": "14:30",
+    "price": "500-500",
+    "url": "https://www.opentix.life/event/2078001512166543361",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1784269879215YwhrMoLude.jpeg"
   },
   {
     "id": "2067174521020350465-2026-12-13-1430",
@@ -64,28 +53,6 @@
     "price": "500-3000",
     "url": "https://www.opentix.life/event/2067174521020350465",
     "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2026-12-13-1100",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "南部",
-    "venue": "衛武營國家藝術文化中心戲劇院",
-    "date": "2026-12-13",
-    "time": "11:00",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2026-12-12-1930",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "南部",
-    "venue": "衛武營國家藝術文化中心戲劇院",
-    "date": "2026-12-12",
-    "time": "19:30",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
   },
   {
     "id": "2087017782302437377-2026-12-13-1500",
@@ -141,17 +108,6 @@
     "price": "600-2000",
     "url": "https://www.opentix.life/event/2087017782302437377",
     "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
-    "id": "2078001512166543361-2026-12-13-1430",
-    "title": "當亞斯遇見人魚",
-    "region": "南部",
-    "venue": "屏東演藝廳實驗劇場",
-    "date": "2026-12-13",
-    "time": "14:30",
-    "price": "500-500",
-    "url": "https://www.opentix.life/event/2078001512166543361",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1784269879215YwhrMoLude.jpeg"
   },
   {
     "id": "2105556026520125441-2026-12-16-1930",
