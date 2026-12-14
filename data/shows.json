@@ -1,115 +1,5 @@
 [
   {
-    "id": "2076511977710968833-2026-12-13-1430",
-    "title": "音樂劇《跑跑殭丙仁》",
-    "region": "北部",
-    "venue": "臺北表演藝術中心 球劇場",
-    "date": "2026-12-13",
-    "time": "14:30",
-    "price": "600-2200",
-    "url": "https://www.opentix.life/event/2076511977710968833",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1784097511239ZFp5fjDrX5.jpeg"
-  },
-  {
-    "id": "2078001512166543361-2026-12-13-1430",
-    "title": "當亞斯遇見人魚",
-    "region": "南部",
-    "venue": "屏東演藝廳實驗劇場",
-    "date": "2026-12-13",
-    "time": "14:30",
-    "price": "500-500",
-    "url": "https://www.opentix.life/event/2078001512166543361",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1784269879215YwhrMoLude.jpeg"
-  },
-  {
-    "id": "2067174521020350465-2026-12-13-1430",
-    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
-    "region": "北部",
-    "venue": "桃園展演中心展演廳",
-    "date": "2026-12-13",
-    "time": "14:30",
-    "price": "500-3000",
-    "url": "https://www.opentix.life/event/2067174521020350465",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
-  },
-  {
-    "id": "2067174521020350465-2026-12-19-1930",
-    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
-    "region": "中部",
-    "venue": "臺中國家歌劇院大劇院",
-    "date": "2026-12-19",
-    "time": "19:30",
-    "price": "500-3000",
-    "url": "https://www.opentix.life/event/2067174521020350465",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
-  },
-  {
-    "id": "2067174521020350465-2026-12-20-1430",
-    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
-    "region": "中部",
-    "venue": "臺中國家歌劇院大劇院",
-    "date": "2026-12-20",
-    "time": "14:30",
-    "price": "500-3000",
-    "url": "https://www.opentix.life/event/2067174521020350465",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2026-12-13-1500",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "南部",
-    "venue": "衛武營國家藝術文化中心戲劇院",
-    "date": "2026-12-13",
-    "time": "15:00",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2027-01-16-1500",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "中部",
-    "venue": "臺中市中山堂",
-    "date": "2027-01-16",
-    "time": "15:00",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2027-01-17-1100",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "中部",
-    "venue": "臺中市中山堂",
-    "date": "2027-01-17",
-    "time": "11:00",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2027-01-16-1930",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "中部",
-    "venue": "臺中市中山堂",
-    "date": "2027-01-16",
-    "time": "19:30",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
-    "id": "2087017782302437377-2027-01-17-1500",
-    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-    "region": "中部",
-    "venue": "臺中市中山堂",
-    "date": "2027-01-17",
-    "time": "15:00",
-    "price": "600-2000",
-    "url": "https://www.opentix.life/event/2087017782302437377",
-    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
-  },
-  {
     "id": "2105556026520125441-2026-12-16-1930",
     "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
     "region": "北部",
@@ -339,6 +229,28 @@
     "price": "800-800",
     "url": "https://www.opentix.life/event/2105853083317858305",
     "image_url": "https://s3.resource.opentix.life/upload/program/1791185633600WWe1sK4Jlp.png"
+  },
+  {
+    "id": "2067174521020350465-2026-12-19-1930",
+    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
+    "region": "中部",
+    "venue": "臺中國家歌劇院大劇院",
+    "date": "2026-12-19",
+    "time": "19:30",
+    "price": "500-3000",
+    "url": "https://www.opentix.life/event/2067174521020350465",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
+  },
+  {
+    "id": "2067174521020350465-2026-12-20-1430",
+    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
+    "region": "中部",
+    "venue": "臺中國家歌劇院大劇院",
+    "date": "2026-12-20",
+    "time": "14:30",
+    "price": "500-3000",
+    "url": "https://www.opentix.life/event/2067174521020350465",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
   },
   {
     "id": "2100752451028361216-2026-12-20-1930",
@@ -583,6 +495,50 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1793147970017w7Aa4IBwWF.png"
   },
   {
+    "id": "2087017782302437377-2027-01-16-1500",
+    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+    "region": "中部",
+    "venue": "臺中市中山堂",
+    "date": "2027-01-16",
+    "time": "15:00",
+    "price": "600-2000",
+    "url": "https://www.opentix.life/event/2087017782302437377",
+    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
+  },
+  {
+    "id": "2087017782302437377-2027-01-17-1100",
+    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+    "region": "中部",
+    "venue": "臺中市中山堂",
+    "date": "2027-01-17",
+    "time": "11:00",
+    "price": "600-2000",
+    "url": "https://www.opentix.life/event/2087017782302437377",
+    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
+  },
+  {
+    "id": "2087017782302437377-2027-01-16-1930",
+    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+    "region": "中部",
+    "venue": "臺中市中山堂",
+    "date": "2027-01-16",
+    "time": "19:30",
+    "price": "600-2000",
+    "url": "https://www.opentix.life/event/2087017782302437377",
+    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
+  },
+  {
+    "id": "2087017782302437377-2027-01-17-1500",
+    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+    "region": "中部",
+    "venue": "臺中市中山堂",
+    "date": "2027-01-17",
+    "time": "15:00",
+    "price": "600-2000",
+    "url": "https://www.opentix.life/event/2087017782302437377",
+    "image_url": "https://s3.resource.opentix.life/upload/program/17884942207654flqd6LLDd.jpeg"
+  },
+  {
     "id": "2100041290423484417-2027-01-22-1930",
     "title": "《烏秋—黑羽的斷翼者》動漫式武打音樂劇",
     "region": "北部",
@@ -715,6 +671,17 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1794209291676DdZNAwNJFf.png"
   },
   {
+    "id": "2127310693560922113-2027-02-14-1430",
+    "title": "音樂劇《阿媽的比基尼》SHOWCASE",
+    "region": "北部",
+    "venue": "臺北市藝文推廣處城市舞台",
+    "date": "2027-02-14",
+    "time": "14:30",
+    "price": "",
+    "url": "https://www.opentix.life/event/2127310693560922113",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796025062587Os3195YuWu.jpeg"
+  },
+  {
     "id": "2130248328231653377-2027-02-20-1430",
     "title": "《有你的所在》人間條件音樂劇 讀劇音樂會",
     "region": "北部",
@@ -746,6 +713,50 @@
     "price": "800-800",
     "url": "https://www.opentix.life/event/2130248328231653377",
     "image_url": "https://s3.resource.opentix.life/upload/program/1796725565422ycWdZkzq8q.jpeg"
+  },
+  {
+    "id": "2128679150571884545-2027-02-20-1430",
+    "title": "音樂劇《臣妾做不到》讀劇演出",
+    "region": "北部",
+    "venue": "禾禾文化空間",
+    "date": "2027-02-20",
+    "time": "14:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2128679150571884545",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796948696879jIQbDW6OOW.jpeg"
+  },
+  {
+    "id": "2128679150571884545-2027-02-20-1930",
+    "title": "音樂劇《臣妾做不到》讀劇演出",
+    "region": "北部",
+    "venue": "禾禾文化空間",
+    "date": "2027-02-20",
+    "time": "19:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2128679150571884545",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796948696879jIQbDW6OOW.jpeg"
+  },
+  {
+    "id": "2128679150571884545-2027-02-21-1430",
+    "title": "音樂劇《臣妾做不到》讀劇演出",
+    "region": "北部",
+    "venue": "禾禾文化空間",
+    "date": "2027-02-21",
+    "time": "14:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2128679150571884545",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796948696879jIQbDW6OOW.jpeg"
+  },
+  {
+    "id": "2128679150571884545-2027-02-21-1930",
+    "title": "音樂劇《臣妾做不到》讀劇演出",
+    "region": "北部",
+    "venue": "禾禾文化空間",
+    "date": "2027-02-21",
+    "time": "19:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2128679150571884545",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796948696879jIQbDW6OOW.jpeg"
   },
   {
     "id": "2118212603954556929-2027-03-12-1930",
