@@ -121,6 +121,28 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1738919085649iBaG7k21y8.jpeg"
   },
   {
+    "id": "2072965831309205504-2026-12-19-1030",
+    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
+    "region": "北部",
+    "venue": "樹林藝文中心演藝廳",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2072965831309205504",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
+  },
+  {
+    "id": "2072965831309205504-2026-12-19-1430",
+    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
+    "region": "北部",
+    "venue": "樹林藝文中心演藝廳",
+    "date": "2026-12-19",
+    "time": "14:30",
+    "price": "600-600",
+    "url": "https://www.opentix.life/event/2072965831309205504",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
+  },
+  {
     "id": "2064993947364380673-2026-12-19-1430",
     "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
     "region": "北部",
@@ -163,28 +185,6 @@
     "price": "600-1200",
     "url": "https://www.opentix.life/event/2064993947364380673",
     "image_url": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg"
-  },
-  {
-    "id": "2072965831309205504-2026-12-19-1030",
-    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-    "region": "北部",
-    "venue": "樹林藝文中心演藝廳",
-    "date": "2026-12-19",
-    "time": "10:30",
-    "price": "600-600",
-    "url": "https://www.opentix.life/event/2072965831309205504",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
-  },
-  {
-    "id": "2072965831309205504-2026-12-19-1430",
-    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-    "region": "北部",
-    "venue": "樹林藝文中心演藝廳",
-    "date": "2026-12-19",
-    "time": "14:30",
-    "price": "600-600",
-    "url": "https://www.opentix.life/event/2072965831309205504",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
   },
   {
     "id": "2078014126655860736-2026-12-19-1430",
@@ -781,6 +781,17 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1796017305578SlmyJQmSDq.png"
   },
   {
+    "id": "2128392380097630209-2027-03-13-1430",
+    "title": "《春雪》音樂劇",
+    "region": "南部",
+    "venue": "屏東藝術館",
+    "date": "2027-03-13",
+    "time": "14:30",
+    "price": "400-800",
+    "url": "https://www.opentix.life/event/2128392380097630209",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796283219877hyjeRV4ymy.png"
+  },
+  {
     "id": "2128405884502786049-2027-03-20-1430",
     "title": "C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
     "region": "北部",
@@ -944,6 +955,28 @@
     "price": "600-1200",
     "url": "https://www.opentix.life/event/2097267213329641473",
     "image_url": "https://s3.resource.opentix.life/upload/program/1789524894941JTLpG4buGd.png"
+  },
+  {
+    "id": "2131239593257529345-2027-06-12-1430",
+    "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+    "region": "北部",
+    "venue": "臺灣戲曲中心大表演廳",
+    "date": "2027-06-12",
+    "time": "14:30",
+    "price": "400-3000",
+    "url": "https://www.opentix.life/event/2131239593257529345",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796972984042xXys3nNgzc.jpeg"
+  },
+  {
+    "id": "2131239593257529345-2027-06-13-1430",
+    "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+    "region": "北部",
+    "venue": "臺灣戲曲中心大表演廳",
+    "date": "2027-06-13",
+    "time": "14:30",
+    "price": "400-3000",
+    "url": "https://www.opentix.life/event/2131239593257529345",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1796972984042xXys3nNgzc.jpeg"
   },
   {
     "id": "2054129876962353153-2026-07-31-1930",
