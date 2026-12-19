@@ -1,55 +1,11 @@
 [
   {
-    "id": "2072965831309205504-2026-12-19-1030",
-    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-    "region": "北部",
-    "venue": "樹林藝文中心演藝廳",
-    "date": "2026-12-19",
-    "time": "10:30",
-    "price": "600-600",
-    "url": "https://www.opentix.life/event/2072965831309205504",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
-  },
-  {
-    "id": "2072965831309205504-2026-12-19-1430",
-    "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-    "region": "北部",
-    "venue": "樹林藝文中心演藝廳",
-    "date": "2026-12-19",
-    "time": "14:30",
-    "price": "600-600",
-    "url": "https://www.opentix.life/event/2072965831309205504",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg"
-  },
-  {
-    "id": "2064993947364380673-2026-12-19-1430",
-    "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
-    "region": "北部",
-    "venue": "誠品表演廳",
-    "date": "2026-12-19",
-    "time": "14:30",
-    "price": "600-1200",
-    "url": "https://www.opentix.life/event/2064993947364380673",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg"
-  },
-  {
     "id": "2064993947364380673-2026-12-20-1430",
     "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
     "region": "北部",
     "venue": "誠品表演廳",
     "date": "2026-12-20",
     "time": "14:30",
-    "price": "600-1200",
-    "url": "https://www.opentix.life/event/2064993947364380673",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg"
-  },
-  {
-    "id": "2064993947364380673-2026-12-19-1830",
-    "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
-    "region": "北部",
-    "venue": "誠品表演廳",
-    "date": "2026-12-19",
-    "time": "18:30",
     "price": "600-1200",
     "url": "https://www.opentix.life/event/2064993947364380673",
     "image_url": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg"
@@ -66,15 +22,26 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1781336018398RIyv3bHAxB.jpeg"
   },
   {
-    "id": "2078014126655860736-2026-12-19-1430",
-    "title": "2026南風音樂節x演藝廳十週年-《漂浪半島》原創音樂劇",
-    "region": "南部",
-    "venue": "恆春文化中心劇場館表演廳",
-    "date": "2026-12-19",
+    "id": "2105556026520125441-2026-12-20-1430",
+    "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
+    "region": "北部",
+    "venue": "PLAY HUB 玩・劇 創意基地",
+    "date": "2026-12-20",
     "time": "14:30",
-    "price": "300-800",
-    "url": "https://www.opentix.life/event/2078014126655860736",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1795393609496vP8nwzCHuz.png"
+    "price": "800-800",
+    "url": "https://www.opentix.life/event/2105556026520125441",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1791176943926XpxaNMSFxI.jpeg"
+  },
+  {
+    "id": "2067174521020350465-2026-12-20-1430",
+    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
+    "region": "中部",
+    "venue": "臺中國家歌劇院大劇院",
+    "date": "2026-12-20",
+    "time": "14:30",
+    "price": "500-3000",
+    "url": "https://www.opentix.life/event/2067174521020350465",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
   },
   {
     "id": "2078014126655860736-2026-12-20-1430",
@@ -88,55 +55,11 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1795393609496vP8nwzCHuz.png"
   },
   {
-    "id": "2105853083317858305-2026-12-21-1930",
-    "title": "【讀劇匯】音樂劇《找死俱樂部》讀劇演出",
-    "region": "北部",
-    "venue": "PLAY HUB 玩・劇 創意基地",
-    "date": "2026-12-21",
-    "time": "19:30",
-    "price": "800-800",
-    "url": "https://www.opentix.life/event/2105853083317858305",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1791185633600WWe1sK4Jlp.png"
-  },
-  {
-    "id": "2105853083317858305-2026-12-19-1430",
-    "title": "【讀劇匯】音樂劇《找死俱樂部》讀劇演出",
-    "region": "北部",
-    "venue": "PLAY HUB 玩・劇 創意基地",
-    "date": "2026-12-19",
-    "time": "14:30",
-    "price": "800-800",
-    "url": "https://www.opentix.life/event/2105853083317858305",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1791185633600WWe1sK4Jlp.png"
-  },
-  {
-    "id": "1881618375330443264-2026-12-19-1930",
-    "title": "《老男孩》音樂劇",
-    "region": "北部",
-    "venue": "臺北表演藝術中心 藍盒子",
-    "date": "2026-12-19",
-    "time": "19:30",
-    "price": "800-3000",
-    "url": "https://www.opentix.life/event/1881618375330443264",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1738919085649iBaG7k21y8.jpeg"
-  },
-  {
     "id": "1881618375330443264-2026-12-20-1430",
     "title": "《老男孩》音樂劇",
     "region": "北部",
     "venue": "臺北表演藝術中心 藍盒子",
     "date": "2026-12-20",
-    "time": "14:30",
-    "price": "800-3000",
-    "url": "https://www.opentix.life/event/1881618375330443264",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1738919085649iBaG7k21y8.jpeg"
-  },
-  {
-    "id": "1881618375330443264-2026-12-19-1430",
-    "title": "《老男孩》音樂劇",
-    "region": "北部",
-    "venue": "臺北表演藝術中心 藍盒子",
-    "date": "2026-12-19",
     "time": "14:30",
     "price": "800-3000",
     "url": "https://www.opentix.life/event/1881618375330443264",
@@ -176,39 +99,6 @@
     "image_url": "https://s3.resource.opentix.life/upload/program/1738919085649iBaG7k21y8.jpeg"
   },
   {
-    "id": "2067174521020350465-2026-12-19-1930",
-    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
-    "region": "中部",
-    "venue": "臺中國家歌劇院大劇院",
-    "date": "2026-12-19",
-    "time": "19:30",
-    "price": "500-3000",
-    "url": "https://www.opentix.life/event/2067174521020350465",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
-  },
-  {
-    "id": "2067174521020350465-2026-12-20-1430",
-    "title": "果陀劇場《Crash, Boom Boom Love!》演唱會音樂劇",
-    "region": "中部",
-    "venue": "臺中國家歌劇院大劇院",
-    "date": "2026-12-20",
-    "time": "14:30",
-    "price": "500-3000",
-    "url": "https://www.opentix.life/event/2067174521020350465",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1790242596445WnLrVNHC25.jpeg"
-  },
-  {
-    "id": "2105556026520125441-2026-12-20-1430",
-    "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
-    "region": "北部",
-    "venue": "PLAY HUB 玩・劇 創意基地",
-    "date": "2026-12-20",
-    "time": "14:30",
-    "price": "800-800",
-    "url": "https://www.opentix.life/event/2105556026520125441",
-    "image_url": "https://s3.resource.opentix.life/upload/program/1791176943926XpxaNMSFxI.jpeg"
-  },
-  {
     "id": "2100752451028361216-2026-12-20-1930",
     "title": "【醫聲．白袍金嗓】施宗賢醫師 廣音域 跨界演唱會",
     "region": "南部",
@@ -218,6 +108,17 @@
     "price": "500-2500",
     "url": "https://www.opentix.life/event/2100752451028361216",
     "image_url": "https://s3.resource.opentix.life/upload/program/1789725616575r8L83APAMd.jpeg"
+  },
+  {
+    "id": "2105853083317858305-2026-12-21-1930",
+    "title": "【讀劇匯】音樂劇《找死俱樂部》讀劇演出",
+    "region": "北部",
+    "venue": "PLAY HUB 玩・劇 創意基地",
+    "date": "2026-12-21",
+    "time": "19:30",
+    "price": "800-800",
+    "url": "https://www.opentix.life/event/2105853083317858305",
+    "image_url": "https://s3.resource.opentix.life/upload/program/1791185633600WWe1sK4Jlp.png"
   },
   {
     "id": "2105961360965922817-2026-12-24-1930",
